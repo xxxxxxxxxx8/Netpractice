@@ -199,7 +199,7 @@ Below are professional diagrams for each level. Images are organized by level fo
 - [avinetworks.com](https://avinetworks.com/glossary/subnet-mask/) - Glossary Subnet mask
 - [packetcoders.io](https://www.packetcoders.io/a-beginners-guide-to-subnetting/) - A Beginners Guide to Subnetting
 
-- [0xC1ph3rX GitHub](https://github.com/xxxxxxxxxx8)
+- [xxxxxxxxxx8 on GitHub](https://github.com/xxxxxxxxxx8)
 - [Subnetting Mastery](https://www.practicalnetworking.net/stand-alone/subnetting-mastery/)
 - [Cisco: Can two hosts with different subnet masks be on the same subnet?](https://learningnetwork.cisco.com/s/question/0D56e0000BNp5TwCQJ/can-two-hosts-with-different-subnet-masks-be-on-the-same-subnet)
 - [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html)
@@ -209,4 +209,4 @@ Below are professional diagrams for each level. Images are organized by level fo
 ---
 This README summarizes networking concepts and the Net Practice project structure. For details on each level, refer to the corresponding JSON files.
 ## Author
-- GitHub: [0xC1ph3rX](https://github.com/xxxxxxxxxx8)
+- GitHub: [xxxxxxxxxx8](https://github.com/xxxxxxxxxx8)
